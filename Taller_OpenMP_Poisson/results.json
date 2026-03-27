@@ -1,0 +1,62 @@
+{
+    "secuencial": {
+        "time": "0.228636",
+        "iters": "7609",
+        "tol": "9.53674e-07",
+        "threads": "1"
+    },
+    "parallel_for": {
+        "time": "0.0862271",
+        "iters": "7611",
+        "tol": "9.53674e-07",
+        "threads": "4"
+    },
+    "collapse": {
+        "time": "0.0862009",
+        "iters": "7623",
+        "tol": "9.53674e-07",
+        "threads": "4"
+    },
+    "sections": {
+        "time": "0.0785784",
+        "iters": "7623",
+        "tol": "9.53674e-07",
+        "threads": "4"
+    },
+    "sched_static": {
+        "time": "0.103249",
+        "iters": "7623",
+        "tol": "9.53674e-07",
+        "threads": "4"
+    },
+    "sched_dynamic": {
+        "time": "0.303566",
+        "iters": "7896",
+        "tol": "9.53674e-07",
+        "threads": "4"
+    },
+    "nowait": {
+        "time": "0.100767",
+        "iters": "7623",
+        "tol": "9.53674e-07",
+        "threads": "4"
+    },
+    "critical": {
+        "time": "0.0971189",
+        "iters": "7608",
+        "tol": "9.53674e-07",
+        "threads": "4"
+    },
+    "atomic": {
+        "time": "0.108501",
+        "iters": "7623",
+        "tol": "9.53674e-07",
+        "threads": "4"
+    },
+    "task": {
+        "time": "0.343056",
+        "iters": "7624",
+        "tol": "9.53674e-07",
+        "threads": "4"
+    }
+}
