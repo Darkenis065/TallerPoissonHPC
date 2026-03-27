@@ -1,0 +1,74 @@
+OUTPUT_START
+Strategy: Secuencial
+Time: 0.228636
+Iterations: 7609
+Tolerance: 9.53674e-07
+Threads: 1
+OUTPUT_END
+OUTPUT_START
+Strategy: Paralelo basico
+Time: 0.0862271
+Iterations: 7611
+Tolerance: 9.53674e-07
+Threads: 4
+OUTPUT_END
+OUTPUT_START
+Strategy: Colapsado de bucles
+Time: 0.0862009
+Iterations: 7623
+Tolerance: 9.53674e-07
+Threads: 4
+OUTPUT_END
+OUTPUT_START
+Strategy: Inicializacion y fuente en paralelo
+Time: 0.0785784
+Time_init_only: 0.000160028
+Iterations: 7623
+Tolerance: 9.53674e-07
+Threads: 4
+OUTPUT_END
+OUTPUT_START
+Strategy: Control explicito + schedule
+Subtype: static
+Time: 0.103249
+Iterations: 7623
+Tolerance: 9.53674e-07
+Threads: 4
+OUTPUT_END
+OUTPUT_START
+Strategy: Control explicito + schedule
+Subtype: dynamic
+Time: 0.303566
+Iterations: 7896
+Tolerance: 9.53674e-07
+Threads: 4
+OUTPUT_END
+OUTPUT_START
+Strategy: Control de sincronizacion
+Subtype: static_nowait
+Time: 0.100767
+Iterations: 7623
+Tolerance: 9.53674e-07
+Threads: 4
+OUTPUT_END
+OUTPUT_START
+Strategy: Critical
+Time: 0.0971189
+Iterations: 7608
+Tolerance: 9.53674e-07
+Threads: 4
+OUTPUT_END
+OUTPUT_START
+Strategy: Atomic
+Time: 0.108501
+Iterations: 7623
+Tolerance: 9.53674e-07
+Threads: 4
+OUTPUT_END
+OUTPUT_START
+Strategy: Task
+Time: 0.343056
+Iterations: 7624
+Tolerance: 9.53674e-07
+Threads: 4
+OUTPUT_END
